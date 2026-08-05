@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Honey Tower Defense Uploader</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin:0; font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif;
+         background:#faf7f0; color:#2b2419; }
+  @media (prefers-color-scheme: dark){ body{ background:#17140f; color:#eee6d8; } }
+  .wrap { max-width:760px; margin:0 auto; padding:48px 20px 80px; }
+  h1 { font-size:28px; margin:0 0 6px; }
+  h2 { font-size:19px; margin:34px 0 10px; }
+  .sub { opacity:.7; margin:0 0 28px; }
+  ul { padding-left:20px; }
+  a { color:#c07800; }
+  @media (prefers-color-scheme: dark){ a{ color:#f0b23c; } }
+  footer { margin-top:44px; padding-top:20px; border-top:1px solid rgba(128,128,128,.35); font-size:14px; opacity:.85; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Honey Tower Defense Uploader</h1>
+  <p class="sub">A private tool used by the developer of <strong>Honey Tower Defense</strong> to upload short
+  promotional videos to their own YouTube channel.</p>
+
+  <h2>What this tool is</h2>
+  <p><em>Honey Tower Defense Uploader</em> is a command-line tool that runs on the developer's own computer.
+  It uploads short promotional videos of the developer's own game,
+  <a href="https://www.roblox.com/games/131361231988210">Honey Tower Defense</a> (a game on Roblox),
+  to a single YouTube channel owned by the same developer:
+  <a href="https://www.youtube.com/@playhoneytd">@playhoneytd</a>.</p>
+
+  <h2>Who can use it</h2>
+  <ul>
+    <li>It is <strong>not distributed</strong> to anyone and is <strong>not publicly accessible</strong>.</li>
+    <li>It is used by <strong>one person</strong> — the developer — on their own machine.</li>
+    <li>It never uploads to, or reads data from, anyone else's YouTube channel.</li>
+  </ul>
+
+  <h2>What it does with the YouTube API</h2>
+  <ul>
+    <li><code>youtube.videos.insert</code> — upload the developer's own promotional videos.</li>
+    <li><code>youtube.channels.list</code> — read the connected channel's own name, so the tool can confirm
+        it is signed in to the correct channel before uploading.</li>
+  </ul>
+  <p>No other YouTube API endpoints are used. No viewer data, analytics, comments, or third-party
+  channel data are collected or stored.</p>
+
+  <h2>Privacy</h2>
+  <p>See the <a href="privacy.html">Privacy Policy</a>.</p>
+
+  <footer>
+    This tool uses <strong>YouTube API Services</strong>.<br>
+    By using it, you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.<br>
+    See also the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.<br>
+    <br>
+    Contact: <a href="mailto:honeytdgame@gmail.com">honeytdgame@gmail.com</a>
+  </footer>
+
+</div>
+</body>
+</html>
